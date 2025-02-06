@@ -97,6 +97,7 @@ Projekt ma na celu usprawnienie procesu robienia notatek ze spotkań online, zap
   - **`.idea`**
     - workspace.xml
 - **`testy`**
+  - bezpieczeństwo.md
   - **`testcafe`**
     - google_test.js
     - send_notes.js
