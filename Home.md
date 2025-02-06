@@ -60,14 +60,25 @@ Projekt ma na celu usprawnienie procesu robienia notatek ze spotkań online, zap
     - **`frontend`**
       - **`static`**
         - events.js
-        - 
-        - 
-        - 
-        - 
-        - 
-        - 
-v
+        - logo.ico
+        - logoo.png
+        - my_notes.js
+        - notes.js
+        - record.js
+        - styles.css
+        - stylesEvents.css
+        - stylesRecord.css
+        - stylesRecordings.css
+        - styles_do_my_notes.css
+        - tlo.png
       - **`templates`**
+        - index.html
+        - my_events.html
+        - my_events2.html
+        - my_google_calendar.html
+        - my_notes.html
+        - my_recordings.html
+        - record.html
     - **`instance`**
       - database.db
     - **`recordings`**
