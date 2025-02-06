@@ -1,5 +1,3 @@
-# NoteWriter
-
 ## Abstrakt
 
 Aplikacja umożliwia automatyczne nagrywanie spotkań, transkrypcję mowy na tekst, generowanie notatek oraz zarządzanie wydarzeniami z kalendarza. Projekt oferuje funkcje takie jak:
