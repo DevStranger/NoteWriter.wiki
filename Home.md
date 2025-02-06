@@ -50,9 +50,24 @@ Projekt ma na celu usprawnienie procesu robienia notatek ze spotkań online, zap
       - google_calendar_integration.py
       - models.py
       - note.py
-      - 
-      - 
+      - recording.py
+      - routes.py
+      - screenshot.py
+      - summary.py
+      - teams_integration.py
+      - test_routes.py
+      - zoom_integraion.py
     - **`frontend`**
+      - **`static`**
+        - events.js
+        - 
+        - 
+        - 
+        - 
+        - 
+        - 
+v
+      - **`templates`**
     - **`instance`**
       - database.db
     - **`recordings`**
